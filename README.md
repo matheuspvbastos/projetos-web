@@ -32,7 +32,6 @@
 - [Carrinho de Compras](https://matheuspvbastos.github.io/projetos-web/javascript/praticando-logica/carrinho-compras)
 - [Compre seu ingresso](https://matheuspvbastos.github.io/projetos-web/javascript/praticando-logica/ingresso)
 - [Calmaria Spa](https://matheuspvbastos.github.io/projetos-web/sass/calmaria-spa)
-- [Portifolio](https://matheuspvbastos.github.io/projetos-web/meu-portifolio)
 
 ## <a name="tecnologias">⚙️ Tecnologias</a>
 
